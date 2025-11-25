@@ -1,0 +1,122 @@
+.login-dark-container {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  background-image: url('https://wallpapercat.com/w/full/3/6/e/175932-3840x2160-desktop-4k-ford-wallpaper.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.login-dark-container::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1;
+}
+
+.login-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 400px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.5rem;
+  padding: 2.5rem;
+  color: white;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.logo-white {
+  height: 40px; 
+}
+
+.form-control-glass {
+  background-color: rgba(0, 0, 0, 0.2); 
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.75rem 1rem;
+}
+.form-control-glass::placeholder { color: rgba(255, 255, 255, 0.5); }
+.form-control-glass:focus {
+  background-color: rgba(0, 0, 0, 0.3);
+  color: white;
+  border-color: var(--ford-blue, #003478);
+  box-shadow: 0 0 0 0.25rem rgba(0, 52, 120, 0.5); 
+}
+
+.input-group-glass {
+  position: relative;
+  display: flex;
+}
+.input-group-glass .form-control-glass {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  z-index: 5; 
+  border-right: none;
+}
+.btn-glass-icon {
+  background-color: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-left: none; 
+  color: rgba(255, 255, 255, 0.7);
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  transition: all 0.2s ease;
+  z-index: 6;
+}
+.btn-glass-icon:hover {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.btn-primary {
+  background-color: var(--ford-blue, #003478);
+  border-color: var(--ford-blue, #003478);
+  padding: 0.75rem;
+  font-size: 1rem;
+}
+
+.btn-demo {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0; 
+}
+.btn-demo:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.alert-danger-glass {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  background-color: rgba(220, 53, 69, 0.1); 
+  border: 1px solid rgba(220, 53, 69, 0.5);
+  color: #f8d7da; 
+  border-radius: 0.375rem;
+}
+
+.form-check-label {
+  font-size: 0.9rem;
+}
+.form-check-input {
+  background-color: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.form-check-input:checked {
+  background-color: var(--ford-blue, #003478);
+  border-color: var(--ford-blue, #003478);
+}
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem rgba(0, 52, 120, 0.5); 
+}

@@ -1,0 +1,194 @@
+.dashboard-dark-container {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-image: url('https://di-uploads-pod41.dealerinspire.com/riverviewford2/uploads/2016/01/2017-Ford-Raptor-3.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding-bottom: 3rem;
+}
+
+.dashboard-dark-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1;
+}
+
+.container-fluid {
+  position: relative;
+  z-index: 2;
+}
+
+.dashboard-header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.75rem 0;
+  background-color: rgba(51, 11, 231, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-left: -1rem;
+  margin-right: -1rem;
+  margin-top: -1rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  z-index: 10;
+}
+
+.dashboard-header h2 {
+  width: 100%;
+  color: white;
+  font-weight: 500;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 50%;
+  right: 1.5rem;
+  transform: translateY(-50%);
+  display: inline-block;
+}
+
+.profile-btn {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.profile-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+  right: 0;
+  border-radius: 0.375rem;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+.profile-dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.glass-card {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: all 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.form-control-glass {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.75rem 1rem;
+}
+
+.form-control-glass::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.form-control-glass:focus {
+  background-color: rgba(0, 0, 0, 0.3);
+  color: white;
+  border-color: var(--ford-blue, #003478);
+  box-shadow: 0 0 0 0.25rem rgba(0, 52, 120, 0.5);
+}
+
+.form-control-glass option {
+  background-color: white;
+  color: black;
+}
+
+.alert-danger-glass {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  background-color: rgba(220, 53, 69, 0.1);
+  border: 1px solid rgba(220, 53, 69, 0.5);
+  color: #f8d7da;
+  border-radius: 0.375rem;
+}
+
+.alert-info-glass {
+  background-color: rgba(13, 202, 240, 0.1);
+  border: 1px solid rgba(13, 202, 240, 0.5);
+  color: #cff4fc;
+}
+
+.card-stat .stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: var(--ford-blue-light, #e6f0ff);
+  color: var(--ford-blue, #003478);
+  font-size: 1.75rem;
+  flex-shrink: 0;
+}
+
+.card-stat .card-text {
+  font-size: 2.25rem;
+  font-weight: 500;
+  color: #ffffff;
+  line-height: 1;
+}
+/* ... (seu css existente) ... */
+
+/* --- NOVO: Botões de Tag para VINs --- */
+.btn-glass-tag {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 0.8rem;
+  border-radius: 20px; /* Bordas bem arredondadas */
+  padding: 0.25rem 0.75rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-glass-tag:hover {
+  background-color: var(--ford-blue, #003478); /* Fica azul ao passar o mouse */
+  border-color: var(--ford-blue, #003478);
+  transform: translateY(-2px); /* Leve subida */
+  color: white;
+}

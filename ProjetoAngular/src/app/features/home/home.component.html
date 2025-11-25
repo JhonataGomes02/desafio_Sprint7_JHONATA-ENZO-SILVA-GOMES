@@ -1,0 +1,69 @@
+<div class="home-dark-container">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top blurry-nav">
+    <div class="container d-flex justify-content-between align-items-center">
+      
+      <div class="hamburger-dropdown" *ngIf="user"> 
+        <button class="btn btn-hamburger" (click)="toggleMenu($event)">
+          <i class="bi bi-list"></i>
+        </button>
+        <div class="dropdown-content" [class.show]="isMenuOpen" (click)="$event.stopPropagation()">
+          <a routerLink="/home" class="dropdown-item active">
+            <i class="bi bi-house-door-fill me-2"></i> Home
+          </a>
+          <a routerLink="/dashboard" class="dropdown-item">
+            <i class="bi bi-grid-1x2-fill me-2"></i> Dashboard
+          </a>
+          <a href="#" (click)="logout($event)" class="dropdown-item">
+            <i class="bi bi-box-arrow-right me-2"></i> Logout
+          </a>
+        </div>
+      </div>
+      <div *ngIf="!user"></div>
+
+      <a class="navbar-brand" routerLink="/home">
+        <img src="/assets/ford.png" alt="Ford Logo">
+      </a>
+
+      <div *ngIf="user">
+        <span class="navbar-text text-white fw-semibold">Olá, {{ user.nome }}</span>
+      </div>
+      <div *ngIf="!user"></div>
+
+    </div>
+  </nav>
+
+  <div class="container d-flex flex-column justify-content-center align-items-center vh-100 text-center text-white hero-content">
+    <h1 class="display-1 fw-bold">FORD DASHBOARD</h1>
+    <p class="lead text-white-50 col-md-8">
+      Acesse o dashboard para visualizar dados em tempo real dos veículos Ford, incluindo vendas, conectividade e atualizações de software.
+    </p>
+    <a routerLink="/dashboard" class="btn btn-primary btn-lg fw-semibold mt-3">
+      Acessar Dashboard <i class="bi bi-arrow-right ms-2"></i>
+    </a>
+  </div>
+
+  <div class="stats-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="stat-card">
+            <h3 class="stat-blue-text">4</h3>
+            <p>Modelos de Veículos</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="stat-card">
+            <h3 class="stat-blue-text">Real-time</h3>
+            <p>Dados Ao Vivo</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="stat-card">
+            <h3 class="stat-blue-text">6+</h3>
+            <p>VINs Ativos</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
